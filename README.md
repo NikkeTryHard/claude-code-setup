@@ -1,0 +1,45 @@
+# Claude Code Setup
+
+Shared configuration for consistent Claude Code workflows.
+
+## 1. Install Superpowers Plugin
+
+Follow the installation instructions at [github.com/obra/superpowers](https://github.com/obra/superpowers?tab=readme-ov-file)
+
+After installing, replace the skills folder with our custom version:
+
+```
+~/.claude/plugins/cache/claude-plugins-official/superpowers/<version>/skills
+```
+
+Replace with: `superpowers/` from this repo.
+
+## 2. Install Slash Commands
+
+Copy the contents of `commands/` to:
+
+```
+~/.claude/commands/
+```
+
+## 3. Install MCP Servers
+
+**Context7:**
+
+```bash
+claude mcp add --header "CONTEXT7_API_KEY: YOUR_API_KEY" --transport http context7 https://mcp.context7.com/mcp
+```
+
+**Brave Search:** [github.com/brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server)
+
+**Sequential Thinking:** [github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)
+
+## 4. Documentation
+
+See `claude-code-documentation/` for reference material on hooks, MCP, skills, and slash commands.
+
+## Workflow
+
+```
+/investigate -> /write-plan -> /execute-plan -> /end-of-worktree -> /fix-all-issues -> /merge -> /cleanup
+```
