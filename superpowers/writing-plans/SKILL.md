@@ -107,6 +107,8 @@ git commit -m "feat: add specific feature"
 
 ## Execution Handoff
 
+If called by /fix-all-issues please continue with fix plan execution as said in the command.
+
 After saving the plan, offer execution choice:
 
 **"Plan complete and saved to `docs/plans/<filename>.md`. Two execution options:**

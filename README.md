@@ -14,6 +14,12 @@ After installing, replace the skills folder with our custom version:
 
 Replace with: `superpowers/` from this repo.
 
+**Important:** Delete any files in the superpowers commands folder to avoid conflicts with custom commands:
+
+```
+~/.claude/plugins/cache/claude-plugins-official/superpowers/<version>/commands/
+```
+
 ## 2. Install Slash Commands
 
 Copy the contents of `commands/` to:
@@ -22,7 +28,14 @@ Copy the contents of `commands/` to:
 ~/.claude/commands/
 ```
 
-## 3. Install MCP Servers
+## 3. Add CLAUDE.md
+
+Copy `CLAUDE.md` from this repo to your project root or global config:
+
+- **Project-level:** `<project-root>/CLAUDE.md`
+- **Global:** `~/.claude/CLAUDE.md`
+
+## 4. Install MCP Servers
 
 **Context7:**
 
@@ -34,7 +47,7 @@ claude mcp add --header "CONTEXT7_API_KEY: YOUR_API_KEY" --transport http contex
 
 **Sequential Thinking:** [github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)
 
-## 4. Documentation
+## 5. Documentation
 
 See `claude-code-documentation/` for reference material on hooks, MCP, skills, and slash commands.
 
