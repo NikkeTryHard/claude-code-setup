@@ -10,6 +10,8 @@ After installing, replace the skills folder with our custom version:
 
 ```
 ~/.claude/plugins/cache/claude-plugins-official/superpowers/<version>/skills
+# Also delete this since it conflicts with commands as in ./claude-code-setup/commands/execute-plan.md
+~/.claude/plugins/cache/claude-plugins-official/superpowers/<version>/skills/executing-plans
 ```
 
 Replace with: `superpowers/` from this repo.
@@ -18,6 +20,8 @@ Replace with: `superpowers/` from this repo.
 
 ```
 ~/.claude/plugins/cache/claude-plugins-official/superpowers/<version>/commands/
+# Also delete this since it conflicts with existing command
+
 ```
 
 ## 2. Install Slash Commands
