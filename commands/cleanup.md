@@ -1,6 +1,5 @@
 ---
 description: Remove current worktree, branch, and plan files.
-allowed-tools: Bash(rm), Bash(git worktree remove), Bash(git branch -d)
 ---
 
 # Housekeeping

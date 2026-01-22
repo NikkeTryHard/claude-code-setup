@@ -1,13 +1,15 @@
 ---
 description: Plan and execute fixes for all review findings using TDD
-allowed-tools: superpowers:writing-plans, superpowers:subagent-driven-development, superpowers:test-driven-development, superpowers:receiving-code-review
 ---
 
-BIG NOTE - ALWAYS BATCH PLANNING OR EXECUTION IN BATCHES FOR EVERY SUBAGENT. DONT LAUNCH ONE SUBAGENT PER TASK ITS TIME CONSUMING. FOR EVERY BATCH LAUNCH CODE QUALITY AND CODE SPEC AGENT IN PARALLEL
+DO NOT STOP AFTER PLANNING
+
+USE PROMPTS AT
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/implementer-prompt.md` - Dispatch implementer subagent
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/spec-reviewer-prompt.md` - Dispatch spec compliance reviewer subagent
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/code-quality-reviewer-prompt.md` - Dispatch code quality reviewer subagent
 
 # Refinement Phase
-
-**Trigger:** Issues found in `/end-of-worktree`
 
 ## 0. Receiving code review.
 Use`superpowers:receiving-code-review`
@@ -23,10 +25,10 @@ Use `superpowers:subagent-driven-development`
 - **Design:** Ensure fixes align with `design-engineer` tokens
 
 ## 3. Review Fixes
-Run the following checks in parallel only after all code issues are fixed from fix plan.
+Run the following checks in parallel with haiku subagents only after all code issues are fixed from fix plan.
 
 ### 1. Logic & Quality Check
-Run `superpowers:requesting-code-review`
+Run `superpowers:requesting-code-review` and spec prompt above
 - Check for Spec Compliance against fix plan and original plan and Code Quality (DRY, Typing)
 
 ### 2. Design System Audit

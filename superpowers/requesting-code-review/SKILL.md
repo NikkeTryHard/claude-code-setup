@@ -9,6 +9,8 @@ Dispatch superpowers:code-reviewer subagent to catch issues before they cascade.
 
 **Core principle:** Review early, review often.
 
+**Use prompt template** at `./code-reviewer.md`
+
 ## When to Request Review
 
 **Mandatory:**

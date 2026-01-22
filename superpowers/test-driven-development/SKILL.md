@@ -13,6 +13,9 @@ Write the test first. Watch it fail. Write minimal code to pass.
 
 **Violating the letter of the rules is violating the spirit of the rules.**
 
+**Load this reference when:** writing or changing tests, adding mocks, or tempted to add test-only methods to production code.
+- `./testing-anti-patterns.md`
+
 ## When to Use
 
 **Always:**

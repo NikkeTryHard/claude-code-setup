@@ -1,6 +1,5 @@
 ---
 description: Aggressively clean all merged branches, stale worktrees, and temporary plans.
-allowed-tools: Bash(find), Bash(git worktree prune), Bash(git branch --merged)
 ---
 
 # Deep Clean

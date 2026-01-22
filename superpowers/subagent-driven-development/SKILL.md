@@ -9,6 +9,11 @@ Execute plan by dispatching fresh subagent per batch, with two parallel code rev
 
 **Core principle:** Fresh subagent per batch + two code review (spec and quality) = high quality, fast iteration
 
+**USE PROMPT TEMPLATE***
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/implementer-prompt.md` - Dispatch implementer subagent
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/spec-reviewer-prompt.md` - Dispatch spec compliance reviewer subagent
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/code-quality-reviewer-prompt.md` - Dispatch code quality reviewer subagent
+
 ## When to Use
 
 ```dot

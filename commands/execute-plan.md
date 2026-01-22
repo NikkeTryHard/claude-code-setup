@@ -1,26 +1,26 @@
 ---
 description: Execute the current batch using TDD and Subagents in a Git Worktree
-allowed-tools: superpowers:subagent-driven-development, superpowers:test-driven-development, superpowers:dispatching-parallel-agents
 ---
 
-BIG NOTE - ALWAYS BATCH PLANNING OR EXECUTION IN BATCHES FOR EVERY SUBAGENT. DONT LAUNCH ONE SUBAGENT PER TASK ITS TIME CONSUMING. FOR EVERY BATCH LAUNCH CODE QUALITY AND CODE SPEC AGENT IN PARALLEL
-Use superpowers:dispatching-parallel-agents when batches can be worked in parallel with no dependency on other batches
+**TDD Enforcement:** You must use `superpowers:test-driven-development`
+
+**USE PROMPT TEMPLATE***
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/implementer-prompt.md` - Dispatch implementer subagent
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/spec-reviewer-prompt.md` - Dispatch spec compliance reviewer subagent
+- `~/.claude/plugins/cache/claude-plugins-official/superpowers/4.0.3/skills/subagent-driven-development/code-quality-reviewer-prompt.md` - Dispatch code quality reviewer subagent
 
 # Execution Phase
 
-**Trigger:** Plan approved by user
-
 ## 0. Investigation
-Use `superpowers:dispatching-parallel-agents` for parallel investigation if needed.
-- Always gather enough context for the best possible code.
+- Always gather enough context for the best possible code. Use haiku subagent for this (fast, efficient)
 
 ## 1. Environment Check
-**Current Status:** !`git worktree list`
+**Current Status:**
 - You **MUST** be in a dedicated git worktree
 - If not, create one using `superpowers:using-git-worktrees` before proceeding. Dont create new worktree inside another
 
 ## 2. Implementation Loop
-Use `superpowers:subagent-driven-development` for each batch
+Use `superpowers:subagent-driven-development`
 - **TDD Enforcement:** You must use `superpowers:test-driven-development`
   - **Red:** Write failing test
   - **Green:** Write minimal code to pass
@@ -28,4 +28,4 @@ Use `superpowers:subagent-driven-development` for each batch
 - **UI Tasks:** Apply `design-engineer` principles. Consistency > Perfection
 
 ## 3. Completion
-Notify user when all batches are complete. Do not review yet
+Notify user only when all batches are complete. Do not review yet

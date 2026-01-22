@@ -4,8 +4,6 @@ Use this template when dispatching a code quality reviewer subagent.
 
 **Purpose:** Verify implementation is well-built (clean, tested, maintainable)
 
-**Only dispatch after spec compliance review passes.**
-
 ```
 Batch tool (superpowers:code-reviewer):
   Use template at requesting-code-review/code-reviewer.md

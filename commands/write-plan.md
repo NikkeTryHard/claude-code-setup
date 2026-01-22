@@ -1,6 +1,5 @@
 ---
 description: Generate a batched implementation plan (3-5 tasks) using the planning skill
-allowed-tools: superpowers:writing-plans, superpowers:brainstorming
 ---
 
 BIG NOTE - ALWAYS BATCH PLANNING OR EXECUTION IN BATCHES FOR EVERY SUBAGENT. DONT LAUNCH ONE SUBAGENT PER TASK ITS TIME CONSUMING. FOR EVERY BATCH LAUNCH CODE QUALITY AND CODE SPEC AGENT IN PARALLEL
